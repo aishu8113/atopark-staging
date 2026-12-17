@@ -47,3 +47,51 @@ html{scroll-padding-top:96px}body{font-family:system-ui,-apple-system,"Hiragino 
     white-space: normal;
   }
 }
+
+/* プロフィール帳：しおり風の見出しと、余白のある回答カード。 */
+#main .book-profile-entry{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:15px 0 24px;padding:18px 20px;background:linear-gradient(116deg,#f2f4e8,#fbf1db);border:1px solid #d9dec8;border-radius:16px}
+.book-profile-entry h2,.book-profile-entry p{margin:2px 0;color:#324a31}
+.book-profile-entry p{font-size:.9rem}
+.book-kicker{color:#4c633e;letter-spacing:.09em;font-size:.72rem;font-weight:850}
+#main .book-profile-entry .btn{min-height:44px}
+.book-person{align-items:center;flex-wrap:wrap;column-gap:8px;row-gap:0}
+.book-person-extra{flex-basis:100%;padding-inline-start:4px}
+button.account-book{display:inline-flex;align-items:center;gap:.5em;max-width:100%;padding:2px 4px;border:0;border-radius:7px;background:transparent;color:inherit;font:inherit;text-align:start;cursor:pointer}
+button.account-book strong{text-decoration:underline;text-decoration-color:#83a180;text-underline-offset:.17em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+button.account-book:hover{background:#ebf0e4;color:#2e512b}
+button.account-book:focus-visible{outline:3px solid #365b32;outline-offset:2px}
+.book-editor,.book-view{display:grid;gap:14px}
+.book-note{color:#50624b;padding:12px 14px;border:1px solid #dae2d1;background:#f1f5eb;border-radius:12px;font-size:.91rem}
+.book-cover{display:flex;gap:15px;align-items:center;padding:clamp(13px,3vw,20px);background:linear-gradient(125deg,#e9f0dc,#fcf1da);border:1px solid #d9e0c9;border-radius:19px}
+.book-cover-copy{min-width:0;overflow-wrap:anywhere}
+.book-cover h3{color:#2e4a30;font-size:clamp(1.35rem,4vw,1.8rem);margin:3px 0}
+.book-cover p{color:#50624b;font-size:.86rem;margin:0}
+.book-cover img,.book-photo-field img{width:clamp(70px,23vw,130px);aspect-ratio:1;object-fit:cover;border-radius:14px;border:2px solid #fff;flex:none}
+.book-photo-field{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.book-photo-field>div{flex:1 1 210px;min-width:0}
+.book-section,.book-read-section{border:1px solid #dce2d2;border-radius:14px;background:#fffefa}
+.book-section summary,.book-heading{display:flex;align-items:center;gap:10px;padding:13px 15px;color:#315034}
+.book-section summary{cursor:pointer;list-style:none;min-height:49px}
+.book-section summary::-webkit-details-marker{display:none}
+.book-section[open] summary{border-bottom:1px solid #e5eadf}
+.book-section summary small,.book-heading p{display:block;margin:2px 0 0;font-size:.79rem;color:#50624b}
+.book-section summary:focus-visible{outline:3px solid #456541;outline-offset:2px;border-radius:14px}
+.book-chevron{margin-inline-start:auto}
+.book-section[open] .book-chevron{transform:rotate(180deg)}
+.book-number{background:#e7efdc;color:#3b5835;border-radius:9px;min-width:2.1em;display:grid;place-items:center;min-height:2.1em;font-weight:850;font-variant-numeric:tabular-nums;flex:none}
+.book-heading h3{margin:0;font-size:1.03rem}
+.book-fields,.book-answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 12px 12px;margin:0}
+.book-fields{padding-top:12px}
+.book-field{display:grid;gap:4px;color:#344c33;font-size:.87rem;font-weight:750;min-width:0}
+.book-field :is(input,select,textarea){width:100%;min-width:0;max-width:100%;box-sizing:border-box;font-size:16px}
+.book-birth{display:flex;gap:8px;flex-wrap:wrap}
+.book-birth label{display:flex;align-items:center;gap:3px;flex:1 1 83px;min-width:0}
+.book-answers>div{background:#f2f5eb;border-radius:9px;padding:8px 11px}
+.book-answers dt{font-size:.79rem;color:#4e6347;font-weight:800}
+.book-answers dd{margin:2px 0 0;color:#263d29;white-space:pre-wrap;overflow-wrap:anywhere}
+.book-save{padding:13px 14px;display:grid;gap:7px;background:#f0f5ec;border-radius:12px}
+.book-check{display:flex;align-items:center;gap:.5em;min-height:36px;font-weight:750}
+.book-check input{width:19px;height:19px;flex:none}
+.book-save small,.book-photo-field small{color:#4d6246}
+.book-loading{padding:12px;color:#4d6246}
+@media(max-width:550px){.book-fields,.book-answers{grid-template-columns:minmax(0,1fr)}#main .book-profile-entry .btn{width:100%}.book-cover{flex-wrap:wrap}}
